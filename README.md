@@ -37,20 +37,4 @@ Front-end da loja de beats **RetroBeats**, feito com **React.js**, **Vite** e **
 - Sidebar de carrinho com cálculo automático do total e botão **"Finalizar no WhatsApp"** que gera o link com a mensagem pré-formatada.
 - Tela **Admin (mock)** com formulário para cadastro de beats e upload de arquivo de áudio (somente simulação).
 
-### Como rodar
-
-1. Certifique-se de ter **Node.js** instalado.
-2. No diretório do projeto:
-
-```bash
-npm install
-npm run dev
-```
-
-3. Acesse o endereço mostrado no terminal (normalmente `http://localhost:5173`).
-
-### Observações
-
-- O campo de telefone usado no link do WhatsApp está como placeholder (`5500000000000`). Substitua pelo número oficial da RetroBeats em `src/utils/whatsapp.js`.
-- Os arquivos de áudio em `src/data/beats.js` usam caminhos como `/audio/midnight.mp3`. Coloque seus `.mp3` reais na pasta `public/audio` com esses nomes ou ajuste os caminhos conforme necessário.
 
